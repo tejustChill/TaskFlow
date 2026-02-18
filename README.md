@@ -1,9 +1,9 @@
 
 # 🚀 TaskFlow
 
-A full-stack Task Management application built with the MERN stack.
+A full-stack Task Management application built using the MERN stack (MongoDB, Express, React, Node.js).
 
-This project includes secure authentication using JWT, password hashing with bcrypt, and full CRUD functionality for managing tasks.
+TaskFlow provides secure user authentication and a responsive dashboard where users can manage their tasks efficiently.
 
 ---
 
@@ -13,7 +13,7 @@ This project includes secure authentication using JWT, password hashing with bcr
 - User Registration
 - User Login
 - JWT-based authentication
-- Protected routes
+- Protected API routes
 - Logout functionality
 
 ### Dashboard
@@ -28,10 +28,10 @@ This project includes secure authentication using JWT, password hashing with bcr
 
 ## 🛡 Security Features
 
-- Password hashing using bcrypt
+- Password hashing using **bcrypt**
 - JWT authentication middleware
-- Protected API routes
-- Environment variables for secrets
+- Protected routes with token validation
+- Environment variables for sensitive data
 - Structured error handling
 
 ---
@@ -40,9 +40,9 @@ This project includes secure authentication using JWT, password hashing with bcr
 
 ### Frontend
 - React (Vite)
-- Bootstrap
+- Bootstrap 5
 - Axios
-- React Router
+- React Router DOM
 - Framer Motion
 - Lucide Icons
 
@@ -51,18 +51,18 @@ This project includes secure authentication using JWT, password hashing with bcr
 - Express.js
 - MongoDB Atlas
 - Mongoose
-- JWT
+- JSON Web Token (JWT)
 - bcrypt
 
 ---
 
 ## ⚙️ Installation & Setup
 
-### 1️⃣ Clone Repository
+### 1️⃣ Clone the Repository
 
 ```bash
-git clone <your-repo-url>
-cd mern-task-manager
+git clone https://github.com/tejustChill/TaskFlow.git
+cd TaskFlow
 ````
 
 ---
@@ -74,7 +74,7 @@ cd backend
 npm install
 ```
 
-Create `.env` file:
+Create a `.env` file inside the `backend` folder and add:
 
 ```
 PORT=5000
@@ -82,17 +82,23 @@ MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_secret_key
 ```
 
-Run backend:
+Start the backend server:
 
 ```bash
 npm run dev
+```
+
+Backend runs at:
+
+```
+http://localhost:5000
 ```
 
 ---
 
 ### 3️⃣ Frontend Setup
 
-Open new terminal:
+Open a new terminal:
 
 ```bash
 cd frontend
@@ -100,7 +106,7 @@ npm install
 npm run dev
 ```
 
-App runs at:
+Frontend runs at:
 
 ```
 http://localhost:5173
@@ -108,142 +114,41 @@ http://localhost:5173
 
 ---
 
-## 🚀 Production Scaling Strategy
-
-To scale this project for production:
-
-* Deploy backend on AWS / Render
-* Deploy frontend on Vercel / Netlify
-* Use HTTPS and secure cookies
-* Implement refresh tokens
-* Add pagination and server-side filtering
-* Add centralized logging
-* Add rate limiting & security middleware (helmet)
-* Dockerize application
-* Add CI/CD pipeline
-
----
-
 ## 📦 API Endpoints
 
-### Auth
+### Authentication
 
-* POST `/api/auth/register`
-* POST `/api/auth/login`
-* GET `/api/auth/profile`
+* `POST /api/auth/register`
+* `POST /api/auth/login`
+* `GET /api/auth/profile`
 
 ### Tasks
 
-* GET `/api/tasks`
-* POST `/api/tasks`
-* PUT `/api/tasks/:id`
-* DELETE `/api/tasks/:id`
+* `GET /api/tasks`
+* `POST /api/tasks`
+* `PUT /api/tasks/:id`
+* `DELETE /api/tasks/:id`
+
+---
+
+## 🚀 Production Scaling Strategy
+
+If deployed to production, this application can be scaled by:
+
+* Deploying backend on AWS / Render / Railway
+* Deploying frontend on Vercel / Netlify
+* Using HTTPS and secure cookies
+* Implementing refresh tokens
+* Adding pagination & server-side filtering
+* Adding rate limiting and security middleware (Helmet)
+* Using centralized logging (Winston / Sentry)
+* Containerizing with Docker
+* Setting up CI/CD pipeline (GitHub Actions)
 
 ---
 
 ## 👨‍💻 Author
 
-Built as part of a full-stack assessment project.
+Developed as part of a full-stack assessment project.
 
-```
-
----
-
-# 🔒 STEP 3 — Add .gitignore Files
-
----
-
-## ✅ Backend `.gitignore`
-
-Inside `backend` create:
-
-```
-
-.gitignore
-
-```
-
-Paste:
-
-```
-
-node_modules
-.env
-
-```
-
----
-
-## ✅ Frontend `.gitignore`
-
-Inside `frontend` create:
-
-```
-
-.gitignore
-
-```
-
-Paste:
-
-```
-
-node_modules
-dist
-
-```
-
----
-
-# 🔥 STEP 4 — Initialize Git
-
-Open terminal:
-
-```
-
-cd C:\Users\tejun\mern-task-manager
-
-```
-
-Now run:
-
-```
-
-git init
-git add .
-git commit -m "Initial full-stack MERN task manager project"
-
-```
-
----
-
-# 🌍 STEP 5 — Create GitHub Repository
-
-1. Go to 👉 https://github.com
-2. Click ➕ (top right)
-3. Click **New Repository**
-4. Name:
-
-```
-
-mern-task-manager
-
-```
-
-5. DO NOT add README (we already have one)
-6. Click **Create Repository**
-
----
-
-# 🔗 STEP 6 — Connect Local to GitHub
-
-GitHub will show commands.
-
-Copy and run:
-
-```
-
-git remote add origin [https://github.com/YOUR_USERNAME/mern-task-manager.git](https://github.com/YOUR_USERNAME/mern-task-manager.git)
-git branch -M main
-git push -u origin main
-
+GitHub: https://github.com/tejustChill
